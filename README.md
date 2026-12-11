@@ -1,11 +1,9 @@
-# README.md
+# Back-end Shopper
 
 ![Tamanho do repositório GitHub](https://img.shields.io/github/repo-size/JKrabbee/back-end-shopper)
 ![Estrelas no GitHub](https://img.shields.io/github/stars/JKrabbee/back-end-shopper)
 ![Forks no GitHub](https://img.shields.io/github/forks/JKrabbee/back-end-shopper)
 ![Licença do GitHub](https://img.shields.io/github/license/JKrabbee/back-end-shopper)
-
-## Back-end-shopper
 
 Este projeto consiste em um servidor Node.js que oferece um serviço de validação de dados a partir de arquivos CSV. Ele permite que os usuários enviem arquivos CSV para serem processados e validados com base em regras específicas definidas no código. O servidor é capaz de validar preços de produtos, tanto para produtos individuais quanto para pacotes de produtos, calculando os preços unitários dos pacotes antes da validação. Além disso, o projeto inclui funcionalidades para registro de logs detalhados, tratamento de erros e suporte a solicitações de diferentes origens (CORS). É uma ferramenta útil para validar e processar dados de produtos em lote a partir de arquivos CSV.
 
